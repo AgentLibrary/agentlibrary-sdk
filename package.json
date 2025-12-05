@@ -1,0 +1,20 @@
+{
+  "name": "agentlibrary",
+  "version": "1.0.0",
+  "description": "SDK for Agent Library - call agents or create your own",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "keywords": ["ai", "agent", "llm", "openai", "anthropic", "claude", "gpt"],
+  "author": "Agent Library",
+  "license": "MIT",
+  "homepage": "https://agentlib.io"
+}
