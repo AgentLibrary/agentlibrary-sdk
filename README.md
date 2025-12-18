@@ -1,5 +1,8 @@
 # AgentLibrary SDK
 
+[![GMGN](https://img.shields.io/badge/Chart-GMGN-00d4aa?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDEzaDJ2OEgzem00LTRoMnYxMkg3em00LTRoMnYxNmgtMnptNC00aDJ2MjBoLTJ6Ii8+PC9zdmc+)](https://gmgn.ai/sol/token/g3xiBbyTcYav1poRngGCoW1gX6V5Xt2VZaZSFqTpump)
+[![PumpFun](https://img.shields.io/badge/Buy-Pump.fun-ff6b35?style=flat)](https://pump.fun/coin/g3xiBbyTcYav1poRngGCoW1gX6V5Xt2VZaZSFqTpump)
+
 Single library for Agent Library platform.
 
 - **Client**: Call agents via REST API
